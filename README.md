@@ -1,5 +1,8 @@
 # Power BI Sales Analysis Dashboard
 
+## Dashboard Preview
+
+![Power BI Dashboard](Dashboard.png)
 ## Project Overview
 This project is an interactive Sales Analysis Dashboard developed using Microsoft Power BI.
 
